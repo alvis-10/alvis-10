@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**alvis-10/alvis-10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Alvis 
 
-Here are some ideas to get you started:
+I am a Financial Engineering student at JKUAT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I am currently learning
+
+- Python
+- Git and GitHub
+- Finance and data analysis
+
+## My goals
+
+I am working towards combining finance, programming, data science and artificial intelligence.
